@@ -11,35 +11,35 @@
     "href": "index.html",
     "title": "About",
     "section": "",
-    "text": "Hello! I am a fourth-year student at the University of Toronto Mississauga. I am studying statistics, economics, and computer science. I am a teaching assistant across three programs (math, statistics, and economics) and have course credits across eight different programs (to be fair - three of those did come from AP courses). My research interests at a high level are statistical (statistics!) and computational (computer science!) applications in the social sciences (economics!).\nBeyond my obligatory interests in my programs, I also enjoy architecture, art museums, philosophy, and sewing."
+    "text": "Hello! I am a first-year PhD student at the University of Toronto. I am supervised by Rohan Alexander at the Department of Statistical Sciences.\nMy research interests at a high level are statistical and computational applications in the social sciences."
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "About",
     "section": "Education",
-    "text": "Education\nUniversity of Toronto Mississauga\nMississauga, ON\nHBSc in Statistics, Economics, and Computer Science\nSept 2022 - June 2026"
+    "text": "Education\nUniversity of Toronto\nToronto, ON\nPhD in Statistics\nSept 2026 - Present\nUniversity of Toronto Mississauga\nMississauga, ON\nHBSc in Statistics, Economics, and Computer Science\nSept 2022 - June 2026"
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
     "title": "About",
     "section": "Experience",
-    "text": "Experience\nData Scientist\nInvestigative Journalism Foundation\nSept. 2025 - Present\nTeaching Assistant\nUniversity of Toronto\nSept. 2024 - Present\nResearch and Development Associate\nInvestigative Journalism Foundation\nMay 2025 - Aug. 2025"
+    "text": "Experience\nTeaching Assistant\nUniversity of Toronto\nSept. 2024 - Present\nData Scientist\nInvestigative Journalism Foundation\nSept. 2025 - Aug. 2026\nResearch and Development Associate\nInvestigative Journalism Foundation\nMay 2025 - Aug. 2025"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
-    "title": "Completed",
+    "title": "Research",
     "section": "",
-    "text": "This lists all the research I have done with professors. Any personal or course-related research is under projects.\n\nCompleted\nPrompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education (Accepted at HDSR)\nMay 2025 – Aug. 2025\nSupervisor: Prof. Rohan Alexander\n\nConducted qualitative interviews and co-authored a research paper on the use of Large Language Models in data science for journal publication (under review at Harvard Data Science Review) while working at the Investigative Journalism Foundation.\nDeveloped and analyzed simulation studies in Python and R to evaluate survey design, sampling assumptions, and response bias; visualized results using ggplot2 and Matplotlib.\nProduced reproducible workflows, notebooks, and technical documentation to support transparent and long-term maintainable research.\n\nPaper\nData Science Institute Talent Showcase | Prompting the Professoriate\nJan. 2026\nPoster\nEstimation under Cox Model with Biased Sampling Data\nMay 2025 - Aug. 2025\nSupervisor: Prof. Omidali Jazi\n\nWrote a research paper comparing Composite Partial Likelihood (CPL) estimation method and Partial Likelihood (PL) estimation method under length-biased sampling, confirming results by Huang & Jin (2012).\nDesigned and ran 40+ simulation conditions on biased sampling with left truncation and right censoring varying hazard shape (constant, increasing, U-shaped), censoring schemes (0–40%), and sample sizes (N=200, 400); evaluated estimator bias, empirical SE, MSE, and CI coverage, and applied methods to the Channing House dataset.\n\nPaper\nUndergraduate Research Showcase | Estimation under Cox Model with Biased Sampling Data\nSept. 2025\nPoster\n\n\nIn Progress\nGreat Expectations: A Qualitative Study of Statistic Students Perspectives on LLMs\nSept. 2025 – Present\nSupervisor: Prof. Rohan Alexander\n\nContributed to the ethics application and research protocol for a qualitative study on student perspectives toward LLMs in statistics courses while working at the Investigative Journalism Foundation.\nConducted literature review on LLM usage, student learning behaviors, and AI-assisted education.\nDeveloped simulation workflows in R to test survey structure, ranking systems, and data-processing procedures.\n\nThe Effect of Omitted Variable Bias on Empirical Papers\nSept. 2025 - Present\nSupervisor: Prof. Roman Zarate\n\nAssisted in a project on omitted variable bias in applied econometrics, focusing on how it affects published empirical results.\nConducted extensive literature reviews of empirical economics papers and documented key model specifications, variables, and results.\nUsed Stata to replicate published results and began analyses to assess the sensitivity of estimates to alternative specifications."
+    "text": "Personal and course-related work is listed under Projects.\n\n\n\nLopez-Miranda, A. E., Timbers, T., & Alexander, R. (2026). Prompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education. Harvard Data Science Review, 8(1). https://hdsr.mitpress.mit.edu/pub/xv4hxs7u/release/2\n\n\n\n\n\n\n\nLearning Spiked Transport Maps via Active Subspace (with A.-A. Pooladian and R. Baptista) (Submitted to AISTATS 2027)\nThe Political Salience of the Israeli-Palestinian Conflict: 1990–2025 (with Sascha Riaz and Chagai Weiss) (Under review, PNAS)\nGenerative AI Boosts Productivity Across the Expertise Ladder (with J. P. Aparicio, D. Valenta, et al.) (Under review, PNAS)\n\n\n\n\n\n\nGreat Expectations: A Qualitative Study of Statistics Students’ Perspectives on LLMs (with Rohan Alexander)\nBridging the Gap: How Practicing Data Scientists Use LLMs in the Wild and What It Means for Data Science Education (with Tiffany A. Timbers, Katherine Burak, Elham Khoda, Ilya Musabirov, Zac Warham, Rohan Alexander, et al.)\n\n\n\n\n\nData Science and Statistics Education in the Era of LLMs. Statistical Education Workshop, Statistical Society of Canada Annual Meeting (2027, invited)  Workshop.\nPrompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education. Data Science Institute Talent Showcase, University of Toronto (Jan. 2026) Poster\nEstimation under Cox Model with Biased Sampling Data. Undergraduate Research Showcase, University of Toronto Mississauga (Sept. 2025) Paper | Poster"
   },
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Ana Elisa Lopez-Miranda",
     "section": "",
-    "text": "Below are the course offerings I have been a teaching assistant for.\nFall 2024\nECO101H5: Principles of Microeconomics with Professor Lee Bailey\nSpring 2025\nECO102H5: Principles of Macroeconomics with Professor Lee Bailey\nSummer 2025\nSTA256H5: Probability and Statistics I with Professor Omidali Jazi\nFall 2025\nECO101H5: Principles of Microeconomics with Professor Lee Bailey\nMAT102H5: Introduction to Mathematical Proofs with Professor Tyler Holden\nSpring 2026\nECO102H5: Principles of Macroeconomics with Professor Lee Bailey\nMAT102H5: Introduction to Mathematical Proofs with Professor Tyler Holden\nSTA260H5: Probability and Statistics II with Professor Omidali Jazi\nSTA305H5: Experimental Design with Professor Omidali Jazi"
+    "text": "Below are the course offerings I have been a teaching assistant for.\nFall 2024\nECO101H5: Principles of Microeconomics with Professor Lee Bailey\nSpring 2025\nECO102H5: Principles of Macroeconomics with Professor Lee Bailey\nSummer 2025\nSTA256H5: Probability and Statistics I with Professor Omidali Jazi\nFall 2025\nECO101H5: Principles of Microeconomics with Professor Lee Bailey\nMAT102H5: Introduction to Mathematical Proofs with Professor Tyler Holden\nSpring 2026\nECO102H5: Principles of Macroeconomics with Professor Lee Bailey\nMAT102H5: Introduction to Mathematical Proofs with Professor Tyler Holden\nSTA260H5: Probability and Statistics II with Professor Omidali Jazi\nSTA305H5: Experimental Design with Professor Omidali Jazi\nSummer 2026\nMAT102H5: Introduction to Mathematical Proofs with Professor Qun Wang\nECO200H5: Microeconomic Theory  with Professor Lee Bailey\nSTA260H5: Probability and Statistics II with Professor Masoud Ataei\nFall 2026\nSTA314H5: Introduction to Statistical Learning with Professor Stanislav Volgushev"
   },
   {
     "objectID": "projects.html",
@@ -68,5 +68,54 @@
     "title": "About",
     "section": "Experience",
     "text": "Experience\nData Scientist Investigative Journalism Foundation Sept. 2025 - Present\nTeaching Assistant University of Toronto Sept. 2024 - Present\nResearch and Development Associate Investigative Journalism Foundation May 2025 - Aug. 2025"
+  },
+  {
+    "objectID": "research.html#peer-reviewed-publications",
+    "href": "research.html#peer-reviewed-publications",
+    "title": "Research",
+    "section": "",
+    "text": "Lopez-Miranda, A. E., Timbers, T., & Alexander, R. (2026). Prompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education. Harvard Data Science Review, 8(1). https://hdsr.mitpress.mit.edu/pub/xv4hxs7u/release/2"
+  },
+  {
+    "objectID": "research.html#under-review",
+    "href": "research.html#under-review",
+    "title": "Research",
+    "section": "",
+    "text": "Learning Spiked Transport Maps via Active Subspace (with A.-A. Pooladian and R. Baptista) (Submitted to AISTATS 2027)\nThe Political Salience of the Israeli-Palestinian Conflict: 1990–2025 (with Sascha Riaz and Chagai Weiss) (Under review, PNAS)\nGenerative AI Boosts Productivity Across the Expertise Ladder (with J. P. Aparicio, D. Valenta, et al.) (Under review, PNAS)"
+  },
+  {
+    "objectID": "research.html#work-in-progress",
+    "href": "research.html#work-in-progress",
+    "title": "Research",
+    "section": "",
+    "text": "Great Expectations: A Qualitative Study of Statistics Students’ Perspectives on LLMs (with Rohan Alexander)\nBridging the Gap: How Practicing Data Scientists Use LLMs in the Wild and What It Means for Data Science Education (with Tiffany A. Timbers, Katherine Burak, Elham Khoda, Ilya Musabirov, Zac Warham, Rohan Alexander, et al.)"
+  },
+  {
+    "objectID": "research.html#presentations",
+    "href": "research.html#presentations",
+    "title": "Research",
+    "section": "",
+    "text": "Data Science and Statistics Education in the Era of LLMs. Statistical Education Workshop, Statistical Society of Canada Annual Meeting (2027, invited)  Workshop.\nPrompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education. Data Science Institute Talent Showcase, University of Toronto (Jan. 2026) Poster\nEstimation under Cox Model with Biased Sampling Data. Undergraduate Research Showcase, University of Toronto Mississauga (Sept. 2025) Paper | Poster"
+  },
+  {
+    "objectID": "research.html#media",
+    "href": "research.html#media",
+    "title": "Research",
+    "section": "",
+    "text": "UTM Big Question Series: Artificial Intelligence (Nov. 2026). https://www.utm.utoronto.ca/support-utm/UTMBigQuestion_AI\nChatbots and changes: UTM undergrad examines how data science profs are grappling with AI. UTM News (Feb. 2026)"
+  },
+  {
+    "objectID": "media.html",
+    "href": "media.html",
+    "title": "Interviews",
+    "section": "",
+    "text": "I am available for commentary on AI and education.\n\nInterviews\n\nUTM Big Question Series: Artificial Intelligence Support UTM Nov. 2026.\n Chatbots and changes: UTM undergrad examines how data science profs are grappling with AI. UTM News Feb. 2026."
+  },
+  {
+    "objectID": "research.html#under-review-1",
+    "href": "research.html#under-review-1",
+    "title": "Research",
+    "section": "",
+    "text": "Prompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education. Data Science Institute Talent Showcase, University of Toronto (Jan. 2026) Poster\nEstimation under Cox Model with Biased Sampling Data. Undergraduate Research Showcase, University of Toronto Mississauga (Sept. 2025) Paper | Poster"
   }
 ]

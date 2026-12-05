@@ -31,3 +31,15 @@ MAT102H5: <a href="https://utm.calendar.utoronto.ca/course/mat102h5" target="_bl
 STA260H5: <a href="https://utm.calendar.utoronto.ca/course/sta260h5" target="_blank" rel="noopener">Probability and Statistics II</a> with Professor Omidali Jazi
 
 STA305H5: <a href="https://utm.calendar.utoronto.ca/course/sta305h5" target="_blank" rel="noopener">Experimental Design</a> with Professor Omidali Jazi
+
+**Summer 2026**
+
+MAT102H5: <a href="https://utm.calendar.utoronto.ca/course/mat102h5" target="_blank" rel="noopener">Introduction to Mathematical Proofs</a> with Professor Qun Wang
+
+ECO200H5: <a href="https://utm.calendar.utoronto.ca/course/eco200y5" target="_blank" rel="noopener">Microeconomic Theory </a> with Professor Lee Bailey
+
+STA260H5: <a href="https://utm.calendar.utoronto.ca/course/sta260h5" target="_blank" rel="noopener">Probability and Statistics II</a> with Professor Masoud Ataei
+
+**Fall 2026**
+
+STA314H5: <a href="https://utm.calendar.utoronto.ca/course/sta260h5" target="_blank" rel="noopener">Introduction to Statistical Learning</a> with Professor Stanislav Volgushev

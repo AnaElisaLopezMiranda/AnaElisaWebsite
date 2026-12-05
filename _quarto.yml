@@ -28,8 +28,10 @@ website:
         text: Research
       - href: projects.qmd
         text: Projects
+      - href: media.qmd
+        text: Media        
   page-footer: |
-    Last updated January 2026  
+    Last updated December 2026  
     © 2026 Ana Elisa Lopez-Miranda
 
 format:

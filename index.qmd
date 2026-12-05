@@ -5,11 +5,17 @@ about:
   template: solana
 ---
 
-Hello! I am a fourth-year student at the University of Toronto Mississauga. I am studying statistics, economics, and computer science. I am a teaching assistant across three programs (math, statistics, and economics) and have course credits across eight different programs (to be fair - three of those did come from AP courses). My research interests at a high level are statistical (statistics!) and computational (computer science!) applications in the social sciences (economics!). 
+Hello! I am a first-year PhD student at the University of Toronto. I am supervised by Rohan Alexander at the Department of Statistical Sciences. 
 
-Beyond my obligatory interests in my programs, I also enjoy architecture, art museums, philosophy, and sewing. 
+My research interests at a high level are statistical and computational applications in the social sciences. 
+
 
 ## Education
+
+University of Toronto    
+Toronto, ON  
+PhD in Statistics  
+Sept 2026 - Present  
 
 University of Toronto Mississauga   
 Mississauga, ON  
@@ -18,13 +24,13 @@ Sept 2022 - June 2026
 
 ## Experience
 
-**Data Scientist**  
-Investigative Journalism Foundation  
-Sept. 2025 - Present  
-
 **Teaching Assistant**  
 University of Toronto  
 Sept. 2024 - Present  
+
+**Data Scientist**  
+Investigative Journalism Foundation  
+Sept. 2025 - Aug. 2026  
 
 **Research and Development Associate**  
 Investigative Journalism Foundation   
