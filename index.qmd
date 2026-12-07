@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: IMG_7297.jpeg
+image: IMG_7297.jpg
 about:
   template: solana
 ---
