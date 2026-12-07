@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: prof.jpg
+image: IMG_7297.jpeg
 about:
   template: solana
 ---
